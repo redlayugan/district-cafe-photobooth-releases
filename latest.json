@@ -1,6 +1,6 @@
 {
- "version": "0.10.0",
- "file": "updates/DistrictCafePhotobooth-update-0.10.0.pbupdate",
- "sha256": "50bee3abe6106cb7052ec21fbe8433f2dcd39b4eccab6256f674d099211f50b5",
- "notes": "First version with online updates."
+ "version": "0.10.1",
+ "file": "updates/DistrictCafePhotobooth-update-0.10.1.pbupdate",
+ "sha256": "d3ecb2bc1178e86d3153e4894354398aaa4f8cac42d0faec1f5868094f1ec601",
+ "notes": "New QR code design with the cafe logo in the middle. The phone download page also shows the logo."
 }
