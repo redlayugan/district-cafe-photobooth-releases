@@ -1,0 +1,6 @@
+{
+ "version": "0.10.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.10.0.pbupdate",
+ "sha256": "50bee3abe6106cb7052ec21fbe8433f2dcd39b4eccab6256f674d099211f50b5",
+ "notes": "First version with online updates."
+}
