@@ -1,6 +1,6 @@
 {
- "version": "0.10.2",
- "file": "updates/DistrictCafePhotobooth-update-0.10.2.pbupdate",
- "sha256": "eebba3f2eb8fcb640a77f1bc711b0ac48e9eb6f98173e4c1410ecbe486c6436d",
- "notes": "District Cafe logo built in: on the start screen, in the QR code, on photo designs and on the phone download page. Brand colors set to the logo's brown and orange."
+ "version": "0.11.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.11.0.pbupdate",
+ "sha256": "deaf7de4115405e752d8fceb588f658142d67057db0568d066c53ba744ac94bb",
+ "notes": "New owner setting: choose District Cafe, District Gym or District Pilates. The name, logo, colors and QR code change together."
 }
