@@ -1,6 +1,6 @@
 {
- "version": "0.13.3",
- "file": "updates/DistrictCafePhotobooth-update-0.13.3.pbupdate",
- "sha256": "30b637f4fb3136e50934ceadf50c5f0623d1bc4da12f9150b2f307f12a0ef554",
- "notes": "The Owner button on the start screen is now a small admin icon. Also includes: QR card with logo inside only (Gym and Pilates), built-in logos, camera turn setting, faster theme screen."
+ "version": "0.13.4",
+ "file": "updates/DistrictCafePhotobooth-update-0.13.4.pbupdate",
+ "sha256": "35019d911d487acdf819388327f0560a1af4a9e719edef5338da43ff86731cee",
+ "notes": "Smaller admin icon on the start screen. Also includes: QR card with logo inside only (Gym and Pilates), built-in logos, camera turn setting, faster theme screen."
 }
