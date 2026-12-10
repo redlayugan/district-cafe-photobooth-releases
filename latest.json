@@ -1,6 +1,6 @@
 {
- "version": "0.13.2",
- "file": "updates/DistrictCafePhotobooth-update-0.13.2.pbupdate",
- "sha256": "43d8e80872856e0f692f0cbc55b43c5a7035e29d15a500a4d0ba040d22aac123",
- "notes": "District Gym and District Pilates: the QR card now shows only the QR code with the logo inside. Built-in gym and Pilates logos, camera turn setting and faster theme screen are included."
+ "version": "0.13.3",
+ "file": "updates/DistrictCafePhotobooth-update-0.13.3.pbupdate",
+ "sha256": "30b637f4fb3136e50934ceadf50c5f0623d1bc4da12f9150b2f307f12a0ef554",
+ "notes": "The Owner button on the start screen is now a small admin icon. Also includes: QR card with logo inside only (Gym and Pilates), built-in logos, camera turn setting, faster theme screen."
 }
