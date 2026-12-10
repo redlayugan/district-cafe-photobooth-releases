@@ -1,6 +1,6 @@
 {
- "version": "0.13.1",
- "file": "updates/DistrictCafePhotobooth-update-0.13.1.pbupdate",
- "sha256": "de955f24703658f5af8ff4cccbf45b4dbe2fcfd33a123af56c2de38279c00ca0",
- "notes": "District Gym and District Pilates logos are now built in (no white background). Also includes the camera turn setting and the faster theme screen."
+ "version": "0.13.2",
+ "file": "updates/DistrictCafePhotobooth-update-0.13.2.pbupdate",
+ "sha256": "43d8e80872856e0f692f0cbc55b43c5a7035e29d15a500a4d0ba040d22aac123",
+ "notes": "District Gym and District Pilates: the QR card now shows only the QR code with the logo inside. Built-in gym and Pilates logos, camera turn setting and faster theme screen are included."
 }
