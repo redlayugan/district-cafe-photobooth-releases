@@ -1,6 +1,6 @@
 {
- "version": "0.11.0",
- "file": "updates/DistrictCafePhotobooth-update-0.11.0.pbupdate",
- "sha256": "deaf7de4115405e752d8fceb588f658142d67057db0568d066c53ba744ac94bb",
- "notes": "New owner setting: choose District Cafe, District Gym or District Pilates. The name, logo, colors and QR code change together."
+ "version": "0.12.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.12.0.pbupdate",
+ "sha256": "b2c8d50a5b9c739ef0a24ca0955882c456aa96ab7f37eb870c6dfc4553f83aed",
+ "notes": "Owner can choose which themes, photo counts and layouts customers see. With one of each, START goes straight to the camera. Hidden themes are never lost."
 }
