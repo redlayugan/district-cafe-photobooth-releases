@@ -1,6 +1,6 @@
 {
- "version": "0.13.0",
- "file": "updates/DistrictCafePhotobooth-update-0.13.0.pbupdate",
- "sha256": "96ca114887406ec7b366c0c3e11d872d3fd76614608bab57c41949cb6cfa8131",
- "notes": "New camera setting for a camera mounted on its side (portrait). Theme and layout screens open faster and use far less memory. A frozen screen now reloads by itself."
+ "version": "0.13.1",
+ "file": "updates/DistrictCafePhotobooth-update-0.13.1.pbupdate",
+ "sha256": "de955f24703658f5af8ff4cccbf45b4dbe2fcfd33a123af56c2de38279c00ca0",
+ "notes": "District Gym and District Pilates logos are now built in (no white background). Also includes the camera turn setting and the faster theme screen."
 }
