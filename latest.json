@@ -1,6 +1,6 @@
 {
- "version": "0.12.0",
- "file": "updates/DistrictCafePhotobooth-update-0.12.0.pbupdate",
- "sha256": "b2c8d50a5b9c739ef0a24ca0955882c456aa96ab7f37eb870c6dfc4553f83aed",
- "notes": "Owner can choose which themes, photo counts and layouts customers see. With one of each, START goes straight to the camera. Hidden themes are never lost."
+ "version": "0.13.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.13.0.pbupdate",
+ "sha256": "96ca114887406ec7b366c0c3e11d872d3fd76614608bab57c41949cb6cfa8131",
+ "notes": "New camera setting for a camera mounted on its side (portrait). Theme and layout screens open faster and use far less memory. A frozen screen now reloads by itself."
 }
