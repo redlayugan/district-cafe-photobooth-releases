@@ -1,6 +1,6 @@
 {
- "version": "0.15.1",
- "file": "updates/DistrictCafePhotobooth-update-0.15.1.pbupdate",
- "sha256": "f5e4c609376e2607a107fe421ba073b0fbb0b3973f36b98d1731153dfcd8c63f",
- "notes": "Shared gallery of the day: staff can add a photo from earlier today after that customer agrees. Customers are asked first; the gallery is off until the owner turns it on."
+ "version": "0.15.2",
+ "file": "updates/DistrictCafePhotobooth-update-0.15.2.pbupdate",
+ "sha256": "ed43b6311a271f7b35fe2407df9482d032d75dd927a7e1345d9ddc88410434ee",
+ "notes": "Shared gallery now shows one photo at a time (swipe, or Back / Next) and opens much faster with many photos."
 }
