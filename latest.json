@@ -1,6 +1,6 @@
 {
- "version": "0.13.4",
- "file": "updates/DistrictCafePhotobooth-update-0.13.4.pbupdate",
- "sha256": "35019d911d487acdf819388327f0560a1af4a9e719edef5338da43ff86731cee",
- "notes": "Smaller admin icon on the start screen. Also includes: QR card with logo inside only (Gym and Pilates), built-in logos, camera turn setting, faster theme screen."
+ "version": "0.14.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.14.0.pbupdate",
+ "sha256": "97440ae4344c53ed435ead74e961f2c5c0b7e478f91abd3bc80003f0ab410586",
+ "notes": "iPhone and iPad: the phone page now shows how to save into the Photos gallery (press and hold, Save to Photos). Works for the photo and the moving GIF."
 }
