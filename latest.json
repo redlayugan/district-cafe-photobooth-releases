@@ -1,6 +1,6 @@
 {
- "version": "0.15.0",
- "file": "updates/DistrictCafePhotobooth-update-0.15.0.pbupdate",
- "sha256": "9dc243694fafdcf291bd784bf04939f53b270162e0b7ecdd36bd8e84db8bf402",
- "notes": "New: shared gallery of the day (off until the owner turns it on; every customer is asked first). Also: iPhone and iPad save into the Photos gallery."
+ "version": "0.15.1",
+ "file": "updates/DistrictCafePhotobooth-update-0.15.1.pbupdate",
+ "sha256": "f5e4c609376e2607a107fe421ba073b0fbb0b3973f36b98d1731153dfcd8c63f",
+ "notes": "Shared gallery of the day: staff can add a photo from earlier today after that customer agrees. Customers are asked first; the gallery is off until the owner turns it on."
 }
