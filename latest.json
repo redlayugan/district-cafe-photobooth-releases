@@ -1,6 +1,6 @@
 {
- "version": "0.17.0",
- "file": "updates/DistrictCafePhotobooth-update-0.17.0.pbupdate",
- "sha256": "0b973b980b3afa93d3e5016891f65578467e704f7adebd5c444836776a58709b",
- "notes": "New Photos tab: staff pick any finished photo by day and show its own download QR to the customer."
+ "version": "0.17.1",
+ "file": "updates/DistrictCafePhotobooth-update-0.17.1.pbupdate",
+ "sha256": "351eb1e3569ef797abadb50ce08fd75fc7a1b4691edcf4662dd82062e84e8406",
+ "notes": "Idle screen: browse today shared gallery on the kiosk without login (only photos customers agreed to share), tap one for its QR. Also the Photos tab for staff."
 }
