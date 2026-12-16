@@ -1,6 +1,6 @@
 {
- "version": "0.15.3",
- "file": "updates/DistrictCafePhotobooth-update-0.15.3.pbupdate",
- "sha256": "2c792d1fd14379016dd539a6d9f24bdca6722237928aa77fbec65da8bb246d2b",
- "notes": "Shared gallery is much faster: one photo at a time (swipe), small previews for viewing, full-size photo when saving."
+ "version": "0.16.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.16.0.pbupdate",
+ "sha256": "b1e67c9cdf0db54c2a3811e7eb9ae97ccc55f1e9fea7d3efe1ed123c10c806bd",
+ "notes": "New: Facebook ready (1080 x 1350) and My Day ready (1080 x 1920) copies of every finished photo, in their own folders. Owner can make copies for photos already taken (Privacy & storage)."
 }
