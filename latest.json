@@ -1,6 +1,6 @@
 {
- "version": "0.14.0",
- "file": "updates/DistrictCafePhotobooth-update-0.14.0.pbupdate",
- "sha256": "97440ae4344c53ed435ead74e961f2c5c0b7e478f91abd3bc80003f0ab410586",
- "notes": "iPhone and iPad: the phone page now shows how to save into the Photos gallery (press and hold, Save to Photos). Works for the photo and the moving GIF."
+ "version": "0.15.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.15.0.pbupdate",
+ "sha256": "9dc243694fafdcf291bd784bf04939f53b270162e0b7ecdd36bd8e84db8bf402",
+ "notes": "New: shared gallery of the day (off until the owner turns it on; every customer is asked first). Also: iPhone and iPad save into the Photos gallery."
 }
