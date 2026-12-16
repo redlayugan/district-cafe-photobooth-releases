@@ -1,6 +1,6 @@
 {
- "version": "0.15.2",
- "file": "updates/DistrictCafePhotobooth-update-0.15.2.pbupdate",
- "sha256": "ed43b6311a271f7b35fe2407df9482d032d75dd927a7e1345d9ddc88410434ee",
- "notes": "Shared gallery now shows one photo at a time (swipe, or Back / Next) and opens much faster with many photos."
+ "version": "0.15.3",
+ "file": "updates/DistrictCafePhotobooth-update-0.15.3.pbupdate",
+ "sha256": "2c792d1fd14379016dd539a6d9f24bdca6722237928aa77fbec65da8bb246d2b",
+ "notes": "Shared gallery is much faster: one photo at a time (swipe), small previews for viewing, full-size photo when saving."
 }
