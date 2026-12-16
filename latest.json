@@ -1,6 +1,6 @@
 {
- "version": "0.16.0",
- "file": "updates/DistrictCafePhotobooth-update-0.16.0.pbupdate",
- "sha256": "b1e67c9cdf0db54c2a3811e7eb9ae97ccc55f1e9fea7d3efe1ed123c10c806bd",
- "notes": "New: Facebook ready (1080 x 1350) and My Day ready (1080 x 1920) copies of every finished photo, in their own folders. Owner can make copies for photos already taken (Privacy & storage)."
+ "version": "0.17.0",
+ "file": "updates/DistrictCafePhotobooth-update-0.17.0.pbupdate",
+ "sha256": "0b973b980b3afa93d3e5016891f65578467e704f7adebd5c444836776a58709b",
+ "notes": "New Photos tab: staff pick any finished photo by day and show its own download QR to the customer."
 }
